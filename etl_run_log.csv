@@ -1,0 +1,5 @@
+﻿run_at,source_file,status,checks_passed,checks_total,fact_sales_rows,fact_purchases_rows,net_sales_valid,purchases_valid,seconds
+2026-12-16T05:53:28,backup.json,SUCCESS,8,8,2034,242,1463000.43,1062867.62,0.4
+2026-12-16T05:54:41,backup.json,FAILED,7,8,2034,242,1463000.43,1062867.62,0.2
+2026-12-16T10:21:02,backup.json,SUCCESS,8,8,2034,242,1463000.43,1062867.62,0.2
+2026-12-16T10:21:03,backup.json,FAILED,7,8,2034,242,1463000.43,1062867.62,0.2
