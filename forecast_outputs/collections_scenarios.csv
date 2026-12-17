@@ -1,0 +1,4 @@
+﻿scenario,from_open_invoices_<=14d,late_collection_(>14d),from_new_sales,total_cash_in_4w
+Low,208961.0,0.0,271571.0,480532.0
+Base,208961.0,6077.0,949799.0,1164838.0
+High,208961.0,12155.0,1143578.0,1364694.0
